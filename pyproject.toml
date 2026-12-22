@@ -8,7 +8,7 @@ version = "1.0"
 description = "Network host discovery, inventory and watch toolkit — fuses TCP, ICMP, ARP, ip-neigh and arping probes with reverse DNS, NetBIOS, mDNS and an embedded OUI vendor table, with topology summaries, watch-mode deltas and TXT/CSV/JSON/Markdown export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ['network', 'discovery', 'sweep', 'arp', 'inventory', 'owlsec']
 classifiers = [
